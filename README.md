@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Vishwas Bisht</h1>
 
 <h3 align="center">Aspiring AI/ML Engineer | Python Developer | Generative AI Enthusiast</h3>
-
+<p align="left"> <img src="https://64.media.tumblr.com/75ee871c3c70501014511f527b342213/74bb6bc1ad2987d5-a1/s1280x1920/ae89e529ec10b97daff14c6aa3db56e663fbe416.gifv" alt="vishwasbisht" /> </p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Exploring+Machine+Learning;Building+RAG+Applications;Learning+Deep+Learning;Turning+Data+Into+Insights" alt="Typing SVG" />
 </p>
@@ -29,10 +29,9 @@ I enjoy exploring how data can be transformed into meaningful insights and how A
 
 Currently, I'm focusing on:
 
-- 🐍 Strengthening my Python programming and SQL skills.
+- 🐍 Learning Agentic AI and its Tools.
 - 📊 Performing data analysis and exploratory data analysis (EDA).
 - 🤖 Learning machine learning algorithms and model evaluation.
-- 🧠 Exploring artificial neural networks and deep learning fundamentals.
 - 💬 Building Retrieval-Augmented Generation (RAG) applications using LangChain.
 - 🚀 Developing practical projects to strengthen my understanding of AI/ML.
 
